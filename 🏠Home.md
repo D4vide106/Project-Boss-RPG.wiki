@@ -1,8 +1,8 @@
-# Boss RPG Online Wiki
+# ⚔️ Boss RPG Online Wiki
 
 Welcome to the **Boss RPG Online** Wiki! Here you will find all the information you need to get started and dive deep into the world of Boss RPG.
 
-## General
+## ⭕General
 
 - [How to Play](#how-to-play)
 - [Hosting a Server](#hosting-a-server)
@@ -11,12 +11,12 @@ Welcome to the **Boss RPG Online** Wiki! Here you will find all the information 
 - [Mods List](#mods-list)
 - [Discord](https://discord.gg/thfPJ7QAPJ)
 
-## Performance Guide
+## ⭕Performance Guide
 
 - [Optimization Tips](#optimization-tips)
 - [Best Settings for Low-End PCs](#low-end-settings)
 
-## Support Me
+## ⭕Support Me
 
 - [PayPal](https://paypal.me/yourlink)
 - [Bisect Hosting (Use Code `Projects` for 25% OFF)](https://bisecthosting.com/Projects)
