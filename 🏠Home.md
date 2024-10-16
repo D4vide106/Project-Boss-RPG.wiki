@@ -1,6 +1,6 @@
-# ⚔️ Boss RPG Online Wiki
+# ⚔️ Project: Boss RPG - Wiki
 
-Welcome to the **Boss RPG Online** Wiki! Here you will find all the information you need to get started and dive deep into the world of Boss RPG.
+Welcome to the **Project: Boss RPG** Wiki! Here you will find all the information you need to get started and dive deep into the world of Boss RPG.
 
 ## ⭕General
 
