@@ -1,4 +1,4 @@
-# 🟪 Boss RPG Online Wiki
+# Boss RPG Online Wiki
 
 Welcome to the **Boss RPG Online** Wiki! Here you will find all the information you need to get started and dive deep into the world of Boss RPG.
 
