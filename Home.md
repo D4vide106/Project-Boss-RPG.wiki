@@ -8,7 +8,7 @@ Welcome to the **Project: Boss RPG** Wiki! Here you will find all the informatio
 - [Hosting a Server](#hosting-a-server)
 - [Pre-generate Your World](#pre-generate-your-world)
 - [Frequently Asked Questions](#faq)
-- [Mods List](#mods-list)
+- [Mods List](https://github.com/D4vide106/Project-Boss-RPG/wiki/Sidebar#mods-list)
 - [Discord](https://discord.gg/thfPJ7QAPJ)
 
 ## ⭕Performance Guide
